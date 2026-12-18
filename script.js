@@ -1,9 +1,9 @@
 /* ============ Lava Rápido do Lek — configurações e comportamento ============ */
 
 /* >>> TROQUE PELO SEU NÚMERO REAL: 55 + DDD + número, só dígitos. Ex.: 5519991234567 <<< */
-const WHATSAPP_NUMBER = "5511999999999";
+const WHATSAPP_NUMBER = "+5519996121142";
 
-const BUSINESS_NAME = "Lava Rápido do Lek";
+const BUSINESS_NAME = "Bahia Lava Jato";
 
 /* Serviços e preços: edite aqui. */
 const SERVICES = [
@@ -24,7 +24,7 @@ const SERVICES = [
   },
   {
     nome: "Lavagem Detalhada",
-    preco: "60,00",
+    preco: "70,00",
     descricao: "Uma limpeza mais cuidadosa, com atenção especial aos cantos e acabamentos.",
     inclui: ["Todos os itens da lavagem completa", "Limpeza detalhada de cantos e frestas", "Atenção aos acabamentos internos", "Acabamento externo caprichado"],
     botao: "Agendar detalhada"
